@@ -1,57 +1,67 @@
-<a href="https://jonathonschloss.com"><img src="assets/header.svg" width="100%" alt="Jonathon Schloss. I build practical tools with AI, then teach people to use them."></a>
-
-<p align="center"><b>Systems over hustle. Leverage over hours.</b></p>
-
-I came to AI from the business side of the trades, and I still start in the same place: find where the work gets stuck, decide how we'll know it worked, then build the smallest thing that fixes it. **Tools draft and check. A person says yes before anything changes.**
-
-Most of what I build runs on private systems, so it isn't here. This is the work I can show, plus a peek at what's on the bench.
-
-<img src="assets/sec-nutshell.svg" width="100%" alt="01. Me in a nutshell">
+<a href="https://www.jonathonschloss.com/"><img width="100%" src="assets/after-hours.svg" alt="Jonathon Schloss · AI architect and builder"></a>
 
 <p align="center">
-  <img src="assets/card-build.svg" width="49%" alt="Build: tools and automations. Custom AI assistants, 47 automation scripts, and a Chrome extension used across the ServiceTitan team.">
-  <img src="assets/card-teach.svg" width="49%" alt="Teach: workshops and 1-on-1s. AI workshops, a new-hire training sprint, and 1-on-1s that get people past the intimidating part.">
-</p>
-<p align="center">
-  <img src="assets/card-lead.svg" width="49%" alt="Lead: how the team delivers. A seat on the leadership team. Rebuilt the docs, workflows and delivery playbook the team runs on.">
-  <img src="assets/card-explore.svg" width="49%" alt="Explore: AI on hardware you control. Local models, assistants that hand work off to each other, and lots of reading and breaking things.">
+  <a href="https://www.jonathonschloss.com/#projects"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://www.jonathonschloss.com/#blog"><b>Build notes</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/jonathonschloss/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://x.com/JonathonSchloss"><b>X</b></a>
 </p>
 
-<img src="assets/sec-lab.svg" width="100%" alt="02. In the lab">
+I came to AI through the trades. A promise made on the phone has to reach the person in the truck. A lot can get lost in between.
 
-<p align="center">
-  <img src="assets/lab-classified-build-01.svg" width="49%" alt="Classified Build 01. Operations that run themselves. People step in when judgment matters. Status: building nightly, private.">
-  <img src="assets/lab-side-quest.svg" width="49%" alt="Side Quest. A story-driven game. Playable prototype in progress.">
-</p>
+I build AI tools that show their sources and teach teams how to check the answers. After hours, I make games, run city simulations and design things I want to hold in my hands.
 
-<p align="center"><sub>Built at night, kept private on purpose. When there's something worth showing, it'll show up here first.</sub></p>
+## Would you erase the originals?
 
-<img src="assets/sec-shipped.svg" width="100%" alt="03. Shipped">
+Here’s a test I wrote for [Solomon’s Echo](https://solomonsecho.com/). You have one drive to clear and two fictional records to go on.
 
-<p align="center">
-  <a href="https://jonathonschloss.com"><img src="assets/shipped-site.svg" width="49%" alt="jonathonschloss.com. My site and learning log: a filterable map of what I do and a timeline of how the work grew."></a>
-  <a href="https://jonathonschloss.com/log/your-first-ai-shortcut-in-five-steps/"><img src="assets/shipped-first-shortcut.svg" width="49%" alt="Your first AI shortcut, in five steps. A beginner checklist for testing whether AI can take the boring part of one task."></a>
-</p>
-<p align="center">
-  <a href="https://jonathonschloss.com/log/ai-shouldnt-hit-send-on-its-own/"><img src="assets/shipped-human-yes.svg" width="49%" alt="AI shouldn't hit send on its own. Every tool I build that changes something does a dry run, shows the change, and waits for a yes."></a>
-</p>
+> **Copy log** &nbsp; 16 concert recordings copied.<br>
+> **Restore test** &nbsp; 16 rehearsal recordings passed.
 
-<img src="assets/sec-experiments.svg" width="100%" alt="04. Experiments">
+<details>
+<summary><strong>What I’d do and why</strong></summary>
 
-<p align="center"><sub>Me learning in public. These are not products.</sub></p>
+**Keep the originals.** The test covered *rehearsals*. The drive holds *concerts*. I’d restore those files and listen before clearing the drive.
 
-<p align="center">
-  <a href="https://jonathonschloss.com/log/how-one-gpu-serves-many-chats/"><img src="assets/exp-gpu.svg" width="49%" alt="How one GPU serves many chats at once. A part-by-part teardown of PagedAttention, with a short script you can run to see the idea yourself."></a>
-  <a href="https://jonathonschloss.com/log/what-im-watching-next/"><img src="assets/exp-watching.svg" width="49%" alt="What I'm watching next. Running smaller models on hardware you control. Lots of reading, lots of breaking things."></a>
-</p>
+That’s why I put the source records beside the AI’s answer. [Remove a source and see what changes →](https://www.jonathonschloss.com/#demo-0)
 
-<img src="assets/sec-findme.svg" width="100%" alt="05. Find me">
+</details>
 
-<p align="center">
-  <a href="https://jonathonschloss.com"><img src="https://img.shields.io/badge/Website-jonathonschloss.com-3dd6c3?style=for-the-badge&labelColor=0e1729" alt="Website"></a>
-  <a href="https://jonathonschloss.com/#log"><img src="https://img.shields.io/badge/Learning_log-Read-e8935a?style=for-the-badge&labelColor=0e1729" alt="Learning log"></a>
-  <a href="https://www.linkedin.com/in/jonathonschloss/"><img src="https://img.shields.io/badge/LinkedIn-Connect-d9b46f?style=for-the-badge&labelColor=0e1729" alt="LinkedIn"></a>
-  <a href="https://x.com/JonathonSchloss"><img src="https://img.shields.io/badge/X-@JonathonSchloss-97b6ff?style=for-the-badge&labelColor=0e1729" alt="X"></a>
-</p>
+## On my workbench
 
-<img src="assets/loop.svg" width="100%" alt="Notice, build, document, teach, repeat.">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://solomonsecho.com/#mission"><img src="assets/echo.webp" width="100%" alt="Concept render of the Solomon’s Echo field terminal"></a><br>
+<a href="https://solomonsecho.com/#mission"><strong>Solomon’s Echo</strong></a><br>
+Check an AI answer in the demo. The field terminal is a concept.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.jonathonschloss.com/#project-city"><img src="assets/stadthuys.webp" width="100%" alt="A route through a Bronx neighborhood at night"></a><br>
+<a href="https://www.jonathonschloss.com/#project-city"><strong>Stadthuys</strong></a><br>
+Move 18 calls in a city simulation. Which neighborhood waits longer?
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.jonathonschloss.com/#project-veil"><img src="assets/thrones-of-the-veil.webp" width="100%" alt="Three poses of a winged fighter in flight"></a><br>
+<a href="https://www.jonathonschloss.com/#project-veil"><strong>Thrones of the Veil</strong></a><br>
+Lead a formation, then fly into the fight in this Unreal Engine prototype.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.jonathonschloss.com/#project-yapp"><img src="assets/yapp-pack.webp" width="100%" alt="A dark green case for a leather-bound Bible"></a><br>
+<a href="https://www.jonathonschloss.com/#project-yapp"><strong>The Yapp Pack</strong></a><br>
+A Bible case concept that shapes the leather at home and protects it in transit.
+</td>
+</tr>
+</table>
+
+[Explore all projects →](https://www.jonathonschloss.com/#projects)
+
+## What I write down
+
+In one version of The Yapp Pack, I made the mechanism so tall that **the lid wouldn’t close.** I keep the drawings from days like that. They make better teaching material than the finished render.
+
+[Read my build notes →](https://www.jonathonschloss.com/#blog)
+
+<img src="assets/nightfall.svg" width="100%" alt="">

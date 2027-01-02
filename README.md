@@ -1,67 +1,30 @@
-<a href="https://www.jonathonschloss.com/"><img width="100%" src="assets/after-hours.svg" alt="Jonathon Schloss · AI architect and builder"></a>
+<p align="center"><a href="https://www.jonathonschloss.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/hero-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp"><img src="assets/hero-day.webp" width="100%" alt="Thousands of tiny bots spell Jonathon Schloss, then build a face, a laptop, a fox mask, a bridge and a stone"></picture></a></p>
+
+<h3 align="center">I build AI systems, software, games and products.</h3>
+
+<p align="center">These are my tiny bots. On my site, you can <a href="https://www.jonathonschloss.com/">push them around</a>.</p>
 
 <p align="center">
-  <a href="https://www.jonathonschloss.com/#projects"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.jonathonschloss.com/#blog"><b>Build notes</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/jonathonschloss/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://x.com/JonathonSchloss"><b>X</b></a>
+<a href="https://solomonsecho.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/echo-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/echo-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/echo-night.webp"><img src="assets/echo-day.webp" width="143" alt="Solomon’s Echo, a private AI command center"></picture></a>
+<a href="https://precisionfsm.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/precision-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/precision-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/precision-night.webp"><img src="assets/precision-day.webp" width="143" alt="Precision, one system for the whole business day"></picture></a>
+<a href="https://www.thepillaroffaith.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/berean-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/berean-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/berean-night.webp"><img src="assets/berean-day.webp" width="143" alt="The Berean, a Bible study app you can step inside"></picture></a>
+<a href="https://www.thepillaroffaith.com/#pillar"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/pillar-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/pillar-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/pillar-night.webp"><img src="assets/pillar-day.webp" width="143" alt="The Pillar, a speaker designed to read the Bible out loud"></picture></a>
+<a href="https://www.thepillaroffaith.com/#keystone"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/keystone-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/keystone-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/keystone-night.webp"><img src="assets/keystone-day.webp" width="143" alt="The Keystone, a small stone that helps you remember who to pray for"></picture></a>
+<a href="https://theyapppack.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/yapp-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/yapp-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/yapp-night.webp"><img src="assets/yapp-day.webp" width="143" alt="The Yapp Pack, a case for leather Bibles"></picture></a>
+<a href="https://www.jonathonschloss.com/#project-city"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/stadthuys-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/stadthuys-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/stadthuys-night.webp"><img src="assets/stadthuys-day.webp" width="143" alt="Stadthuys, a city simulator"></picture></a>
+<a href="https://www.jonathonschloss.com/#project-veil"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/thrones-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/thrones-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/thrones-night.webp"><img src="assets/thrones-day.webp" width="143" alt="Thrones of the Veil, a game about winged armies"></picture></a>
+<a href="https://www.jonathonschloss.com/#project-marked"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/marked-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/marked-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/marked-night.webp"><img src="assets/marked-day.webp" width="143" alt="Marked 4 Trial, a game about a fox mask and four cuts"></picture></a>
 </p>
 
-I came to AI through the trades. A promise made on the phone has to reach the person in the truck. A lot can get lost in between.
-
-I build AI tools that show their sources and teach teams how to check the answers. After hours, I make games, run city simulations and design things I want to hold in my hands.
-
-## Would you erase the originals?
-
-Here’s a test I wrote for [Solomon’s Echo](https://solomonsecho.com/). You have one drive to clear and two fictional records to go on.
-
-> **Copy log** &nbsp; 16 concert recordings copied.<br>
-> **Restore test** &nbsp; 16 rehearsal recordings passed.
+<p align="center">Prototypes, designs and early ideas. Click one to see how far along it is.</p>
 
 <details>
-<summary><strong>What I’d do and why</strong></summary>
-
-**Keep the originals.** The test covered *rehearsals*. The drive holds *concerts*. I’d restore those files and listen before clearing the drive.
-
-That’s why I put the source records beside the AI’s answer. [Remove a source and see what changes →](https://www.jonathonschloss.com/#demo-0)
-
+<summary><b>Give the bots ten cups of coffee</b></summary>
+<br>
+<p align="center"><a href="https://www.jonathonschloss.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/coffee-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/coffee-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/coffee-night.webp"><img src="assets/coffee-day.webp" width="100%" alt="The bots lose control and build everything at once"></picture></a></p>
+<p align="center">Too much. <a href="https://www.jonathonschloss.com/">You try pouring.</a></p>
 </details>
 
-## On my workbench
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://solomonsecho.com/#mission"><img src="assets/echo.webp" width="100%" alt="Concept render of the Solomon’s Echo field terminal"></a><br>
-<a href="https://solomonsecho.com/#mission"><strong>Solomon’s Echo</strong></a><br>
-Check an AI answer in the demo. The field terminal is a concept.
-</td>
-<td width="50%" valign="top">
-<a href="https://www.jonathonschloss.com/#project-city"><img src="assets/stadthuys.webp" width="100%" alt="A route through a Bronx neighborhood at night"></a><br>
-<a href="https://www.jonathonschloss.com/#project-city"><strong>Stadthuys</strong></a><br>
-Move 18 calls in a city simulation. Which neighborhood waits longer?
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.jonathonschloss.com/#project-veil"><img src="assets/thrones-of-the-veil.webp" width="100%" alt="Three poses of a winged fighter in flight"></a><br>
-<a href="https://www.jonathonschloss.com/#project-veil"><strong>Thrones of the Veil</strong></a><br>
-Lead a formation, then fly into the fight in this Unreal Engine prototype.
-</td>
-<td width="50%" valign="top">
-<a href="https://www.jonathonschloss.com/#project-yapp"><img src="assets/yapp-pack.webp" width="100%" alt="A dark green case for a leather-bound Bible"></a><br>
-<a href="https://www.jonathonschloss.com/#project-yapp"><strong>The Yapp Pack</strong></a><br>
-A Bible case concept that shapes the leather at home and protects it in transit.
-</td>
-</tr>
-</table>
-
-[Explore all projects →](https://www.jonathonschloss.com/#projects)
-
-## What I write down
-
-In one version of The Yapp Pack, I made the mechanism so tall that **the lid wouldn’t close.** I keep the drawings from days like that. They make better teaching material than the finished render.
-
-[Read my build notes →](https://www.jonathonschloss.com/#blog)
-
-<img src="assets/nightfall.svg" width="100%" alt="">
+<p align="center"><b>Got an idea that won’t leave you alone?</b><br>Good. I like the strange ones. <a href="https://www.linkedin.com/in/jonathonschloss/">Message me on LinkedIn</a> or <a href="https://x.com/JonathonSchloss">find me on X</a>.</p>
